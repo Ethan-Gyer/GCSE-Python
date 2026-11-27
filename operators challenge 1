@@ -1,0 +1,6 @@
+#Relational/Comparison Operator challenge2
+#Run the code, it returns "False"
+#Change the operator so that...
+#.."True" is displayed
+
+print(100 < 100)
